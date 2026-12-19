@@ -21,7 +21,7 @@ The extension is plain JavaScript with no build step: the files at the repo root
 - The end-to-end test is in `scripts/e2e`; it needs the Bifurc desktop app.
 
 Changing a file the extension ships means a version bump in `manifest.json` (the maintainer does this at release).
-The app repo's [CONTRIBUTING.md](https://github.com/HarshalKudale/bifurc/blob/master/CONTRIBUTING.md) covers the
+The app repo's [CONTRIBUTING.md](https://github.com/Bifurc/bifurc/blob/master/CONTRIBUTING.md) covers the
 rest.
 
 ## Commits and PRs
@@ -35,4 +35,4 @@ Report vulnerabilities privately; see [SECURITY.md](SECURITY.md).
 
 ## Need help?
 
-See [SUPPORT.md](SUPPORT.md), or write to **contact@bifurc.app**.
+See [SUPPORT.md](SUPPORT.md).
