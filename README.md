@@ -1,11 +1,11 @@
 # Bifurc Companion
 
-[![CI](https://github.com/HarshalKudale/bifurc-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshalKudale/bifurc-extension/actions/workflows/ci.yml)
+[![CI](https://github.com/Bifurc/bifurc-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/Bifurc/bifurc-extension/actions/workflows/ci.yml)
 [![Chrome users](https://img.shields.io/chrome-web-store/users/dcifgipphabedoiemccjpocgiganpjhi)](https://chromewebstore.google.com/detail/dcifgipphabedoiemccjpocgiganpjhi)
 [![Firefox users](https://img.shields.io/amo/users/bifurc-companion)](https://addons.mozilla.org/firefox/addon/bifurc-companion/)
-[![License](https://img.shields.io/badge/license-Bifurc%20(non--commercial)-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 
-The browser extension for [Bifurc](https://github.com/HarshalKudale/bifurc). It sends your browser's traffic
+The browser extension for [Bifurc](https://github.com/Bifurc/bifurc). It sends your browser's traffic
 through the Bifurc desktop app's proxy, so you can capture, mock and rewrite requests, HTTPS included, without
 installing a certificate.
 
@@ -14,7 +14,7 @@ installing a certificate.
 - [Chrome Web Store](https://chromewebstore.google.com/detail/dcifgipphabedoiemccjpocgiganpjhi) (also Edge, Brave)
 - [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/bifurc-companion/)
 
-You also need the [Bifurc desktop app](https://github.com/HarshalKudale/bifurc). **Routing HTTPS pages through
+You also need the [Bifurc desktop app](https://github.com/Bifurc/bifurc). **Routing HTTPS pages through
 the engine needs Bifurc 0.6.2 or later.**
 
 ## Load it unpacked
@@ -43,8 +43,10 @@ Set `BIFURC_BIN` to the folder with `bifurc-engine` and `bifurc` (see the header
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) and the [CLA](CLA.md)
 - [SECURITY.md](SECURITY.md)
-- [LICENSE](LICENSE): free for personal and non-commercial use. Commercial or enterprise use needs written
-  permission, and redistribution is not allowed. See also [TRADEMARKS.md](TRADEMARKS.md).
+- [LICENSE](LICENSE): free and open source under the GNU AGPL 3.0 or later, for people and companies alike. If you
+  share a changed version, publish its source under the AGPL and keep the credit "Bifurc, created by Harshal
+  Kudale". A fork you distribute needs its own name, see [TRADEMARKS.md](TRADEMARKS.md). If the AGPL doesn't work
+  for your organization, ask for a separate license through the [contact form](https://bifurc.github.io/contact).
 
 ## Support Bifurc
 
@@ -53,4 +55,4 @@ Bifurc is free and maintained by one person.
 [GitHub Sponsors](https://github.com/sponsors/HarshalKudale). A star on the repo
 helps too.
 
-Contact: contact@bifurc.app
+Contact: open an [issue](https://github.com/Bifurc/bifurc-extension/issues), or use the [contact form](https://bifurc.github.io/contact). There is no email address.

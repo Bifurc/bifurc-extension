@@ -121,7 +121,7 @@ writeFileSync(join(data, "app.json"), JSON.stringify({
     hasSeenWelcome: true, port: PORTS.edge, forwardProxyPort: PORTS.forward, companionPort: PORTS.companion,
     mailPort: PORTS.mail,
 }));
-const env = { ...process.env, BIFURC_TELEMETRY: "0", DO_NOT_TRACK: "1" };
+const env = { ...process.env };
 const engine = spawn(join(BIFURC, `bifurc-engine${EXE}`), ["--data-dir", data, "--no-tray", "--edge-port", String(PORTS.edge)], { env, stdio: ["ignore", "pipe", "pipe"] });
 let engineLog = "";
 engine.stdout.on("data", (c) => (engineLog += c));
