@@ -1,6 +1,7 @@
 {
     "name": "bifurc-companion",
     "private": true,
+    "license": "AGPL-3.0-or-later",
     "description": "Send browser traffic through the Bifurc desktop app's proxy",
     "scripts": {
         "package:chrome": "node scripts/package.mjs chrome",
