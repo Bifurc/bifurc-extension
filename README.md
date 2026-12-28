@@ -4,6 +4,9 @@
 [![Chrome users](https://img.shields.io/chrome-web-store/users/dcifgipphabedoiemccjpocgiganpjhi)](https://chromewebstore.google.com/detail/dcifgipphabedoiemccjpocgiganpjhi)
 [![Firefox users](https://img.shields.io/amo/users/bifurc-companion)](https://addons.mozilla.org/firefox/addon/bifurc-companion/)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/Bifurc/bifurc-extension?style=flat)](https://github.com/Bifurc/bifurc-extension/stargazers)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
 
 The browser extension for [Bifurc](https://github.com/Bifurc/bifurc). It sends your browser's traffic
 through the Bifurc desktop app's proxy, so you can capture, mock and rewrite requests, HTTPS included, without
